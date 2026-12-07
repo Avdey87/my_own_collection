@@ -1,0 +1,8 @@
+---
+- name: Test my own role from collection
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  
+  roles:
+    - my_own_role
